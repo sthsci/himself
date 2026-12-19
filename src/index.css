@@ -583,12 +583,6 @@ label input {
     calc(1.5ch - var(--border-thickness) / 2);
 }
 
-.project-panel-personal {
-  border-style: solid;
-  border-inline-start-width: calc(var(--border-thickness) * 4);
-  background: var(--background-color-alt);
-}
-
 .project-panel > * {
   margin-top: 0;
 }
@@ -641,15 +635,13 @@ label input {
   display: flow-root;
 }
 
-.project-figure-thumbnail {
-  float: right;
-  width: min(32%, 260px);
-  margin: 0 0 var(--line-height) 2ch;
+.project-panel-personal .project-title {
+  margin: 0 0 var(--line-height);
+  font-size: 1em;
 }
 
-.project-figure-thumbnail figcaption {
-  font-size: 0.8em;
-  line-height: 1.5;
+.project-panel-personal .project-actions {
+  clear: both;
 }
 
 .project-figure figcaption {
@@ -831,12 +823,6 @@ label input {
   .project-figure-inset {
     float: none;
     width: min(85%, 30ch);
-    margin: 0 auto var(--line-height);
-  }
-
-  .project-figure-thumbnail {
-    float: none;
-    width: min(100%, 240px);
     margin: 0 auto var(--line-height);
   }
 

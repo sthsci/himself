@@ -207,12 +207,12 @@ Experiments outside my academic research.
 <article class="project-panel project-panel-personal" aria-labelledby="cooked-whatif-title">
 <p class="project-kicker">Personal experiment · Built with Claude</p>
 <div class="project-copy">
-<h3 id="cooked-whatif-title">High-Dimensional Universities</h3>
-<figure class="project-figure project-figure-thumbnail">
+<h3 class="project-title" id="cooked-whatif-title">High-Dimensional Universities</h3>
+<figure class="project-figure project-figure-inset">
 <a href="https://sthsci.github.io/cooked-whatif/world/atlas.html#m=tsne&amp;c=region" target="_blank" rel="noopener noreferrer">
 <img class="project-asset" src="demo/cooked-whatif/tsne.svg" width="1000" height="780" loading="lazy" alt="t-SNE scatter plot of 3,304 universities, coloured by eight regions. Open the interactive atlas to identify and compare individual universities." />
 </a>
-<figcaption><a href="https://sthsci.github.io/cooked-whatif/world/atlas.html#m=tsne&amp;c=region" target="_blank" rel="noopener noreferrer">Explore t-SNE ↗</a><br>One point per university. Gaps and cluster sizes are not to scale.</figcaption>
+<figcaption>Each point is a university. Nearby points indicate similar profiles; gaps and cluster sizes are not to scale.</figcaption>
 </figure>
 <p>How does a university look when you change what you measure? This interactive project maps 3,304 universities across eight regions, with views of degree programmes, research organisations and a career-paths pilot. You can compare estimated AI exposure with other measures and change ranking weights to see which universities come out on top.</p>
 <p>I built it with Claude as a test of what the model could make from a screenshot. The AI exposure scores describe tasks people can already perform with a chatbot; they do not predict whether a job will be replaced. The repository documents the data, methods, limitations and credits.</p>
