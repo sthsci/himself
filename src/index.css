@@ -583,6 +583,12 @@ label input {
     calc(1.5ch - var(--border-thickness) / 2);
 }
 
+.project-panel-personal {
+  border-style: solid;
+  border-inline-start-width: calc(var(--border-thickness) * 4);
+  background: var(--background-color-alt);
+}
+
 .project-panel > * {
   margin-top: 0;
 }

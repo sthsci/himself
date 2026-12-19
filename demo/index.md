@@ -200,6 +200,29 @@ Time-lapse microscopy lets me follow an immune cell from one target to the next.
 
 <br>
 
+## Side projects {#side-projects}
+
+Experiments outside my academic research.
+
+<article class="project-panel project-panel-personal" aria-labelledby="cooked-whatif-title">
+<p class="project-kicker">Personal experiment · Built with Claude</p>
+<div class="project-copy">
+<h3 id="cooked-whatif-title">High-Dimensional Universities</h3>
+<p>How does a university look when you change what you measure? This interactive project maps 3,304 universities across eight regions, with views of degree programmes, research organisations and a career-paths pilot. You can compare estimated AI exposure with other measures and change ranking weights to see which universities come out on top.</p>
+<p>I built it with Claude as a test of what the model could make from a screenshot. The AI exposure scores describe tasks people can already perform with a chatbot; they do not predict whether a job will be replaced. The repository documents the data, methods, limitations and credits.</p>
+<div class="project-actions">
+<a class="icon-button" href="https://sthsci.github.io/cooked-whatif/" target="_blank" rel="noopener noreferrer">Explore the project</a>
+<a class="icon-button" href="https://github.com/sthsci/cooked-whatif" target="_blank" rel="noopener noreferrer">Code and methods on GitHub</a>
+</div>
+</div>
+</article>
+
+<br>
+
+---
+
+<br>
+
 ## Publications
 
 <p>
