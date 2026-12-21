@@ -1,41 +1,99 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage[margin=21mm]{geometry}
-\usepackage{xcolor}
-\definecolor{leaf}{HTML}{245640}
-\pagestyle{empty}
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage[margin=19mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{xcolor,tabularx,booktabs,enumitem,fancyhdr,titlesec,microtype}
+\usepackage[hidelinks]{hyperref}
+\definecolor{protocolblue}{HTML}{174A70}
+\definecolor{muted}{HTML}{5B626B}
+\hypersetup{pdftitle={Hoffer vegetable soup: a single-pot protocol for cabbage and kabocha squash},pdfauthor={},pdfsubject={Kitchen protocol}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
-\newcommand{\heading}[1]{\par\vspace{7pt}{\large\sffamily\bfseries\color{leaf}#1}\par}
-\newcommand{\step}[3]{\par\hangindent=22pt\makebox[22pt][l]{\color{leaf}\bfseries #1}\textbf{#2} #3\par}
+\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{7pt}
+\renewcommand{\arraystretch}{1.14}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries KITCHEN PROTOCOLS}
+\fancyhead[R]{\sffamily\small Protocol 01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Hoffer vegetable soup}
+\fancyfoot[R]{\sffamily\footnotesize\thepage}
+\setlength{\headheight}{14pt}
+\renewcommand{\headrulewidth}{0.7pt}
+\titleformat{\section}{\sffamily\large\bfseries}{\thesection}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titleformat{\subsection}{\bfseries}{\thesubsection}{0pt}{}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newcommand{\tablecaption}[1]{{\sffamily\footnotesize\color{muted}#1}\par\vspace{2pt}}
+\newcommand{\critical}[2]{\par{\color{protocolblue}\sffamily\scriptsize\bfseries #1}\enspace #2\par}
+\author{}
+\date{}
 \begin{document}
-{\sffamily\bfseries\color{leaf} KITCHEN PROTOCOL \quad 01\hfill ELEPHES SUNG}\par
-{\color{leaf}\hrule height 1.4pt}
-\vspace{13pt}
-{\Huge\bfseries Hoffer veggie soup}\par
-\vspace{4pt}
-I usually start with cabbage, onion, carrot and Japanese pumpkin. If I can't find pumpkin, I use butternut squash or a potato. A few pieces of squash will break down as the soup cooks and give the broth a little body.\par
-\vspace{6pt}
-\hrule
+{\sffamily\small\bfseries\color{protocolblue}PROTOCOL\quad KITCHEN METHODS}\par
 \vspace{5pt}
-{\sffamily\textbf{Yield} \ 2 generous bowls \hfill \textbf{Prep} \ 10 min \hfill \textbf{Cooking} \ 20--25 min}\par
-\vspace{3pt}\hrule
-\heading{Materials}
-\begin{tabular}{@{}p{0.45\linewidth}p{0.49\linewidth}@{}}
-200 g cabbage & 750 ml water, plus more as needed\\
-1 medium onion & 1 tbsp extra virgin olive oil\\
-1 large carrot & 1/4 tsp salt, plus more to taste\\
-250 g prepared kabocha squash & Freshly ground black pepper
-\end{tabular}\par
-\textbf{Optional additions.} 2 eggs or 150 g raw peeled prawns, and a few drops of toasted sesame oil. For a sharper broth, add a chopped tomato with the vegetables.\par
-\textbf{Equipment.} A 3-litre pot with a lid, a knife, a chopping board and a spoon.
-\heading{Procedure}
-\step{1}{Chop the vegetables.}{Wash the vegetables. Cut the cabbage into broad strips, slice the onion and cut the carrot into thin rounds. Peel and deseed the squash, then cut it into 2 cm cubes.}
-\step{2}{Fill the pot.}{Pour in the water first. Add the olive oil, then the vegetables and salt. Cover and bring to the boil over medium-high heat.}
-\step{3}{Simmer gently.}{Reduce the heat and leave the lid slightly ajar. Stir once the cabbage wilts. Simmer for 15--20 min, until a fork slides easily into the carrot and squash.}
-\step{4}{Add protein if you like.}{For egg ribbons, beat the eggs and pour them slowly into the simmering soup while stirring gently. Cook until fully set. For prawns, simmer for about 3--4 min, until opaque and steaming hot throughout.}
-\step{5}{Season and serve.}{Remove from the heat. Taste, adjust the salt and grind over some black pepper. Divide between two bowls and finish with sesame oil if you like.}
-\heading{Troubleshooting}
-\textbf{Too thin?} Mash a few cubes of squash against the side of the pot and stir them back in. \textbf{Too thick?} Stir in hot water, a splash at a time, then taste again.
-\heading{Anticipated results}
-The cabbage should be silky and the carrot tender. Look for a golden, lightly sweet broth with a few pieces of squash still holding their shape.
+{\fontsize{25}{28}\selectfont\bfseries Hoffer vegetable soup: a single-pot protocol for cabbage and kabocha squash\par}
+\vspace{9pt}
+{\sffamily\small Author\quad\textcolor{muted}{\rule{48mm}{0.3pt}}}\par
+\vspace{8pt}\hrule\vspace{5pt}
+{\sffamily\small\textbf{Yield}\enspace 2 generous bowls\hfill\textbf{Preparation}\enspace 10 min\hfill\textbf{Cooking}\enspace 20--25 min}\par
+\vspace{4pt}\hrule
+\section*{Abstract}
+This protocol describes the preparation of Hoffer vegetable soup from cabbage, onion, carrot and kabocha squash in a single pot. The vegetables are heated in water with olive oil and salt, then simmered until tender. Partial disintegration of the squash provides body to the broth. Optional additions include egg ribbons or prawns, tomato and toasted sesame oil. The procedure yields 2 generous bowls and requires 10 min of preparation and 20--25 min of cooking. The anticipated product is a golden, lightly sweet broth containing tender vegetables and partially intact squash.
+\section*{Introduction}
+Hoffer vegetable soup combines cabbage, onion, carrot and Japanese pumpkin (kabocha squash) in a water-based broth. The method uses a single heating vessel: water, oil, vegetables and salt are brought to the boil together, followed by gentle simmering. Vegetable tenderness and broth consistency provide the practical endpoints for cooking.
+\subsection*{Adaptations and scope}
+Butternut squash or a potato may replace the kabocha squash when it is unavailable. A chopped tomato may be added with the vegetables for a sharper broth. Eggs or prawns are optional additions near the end of cooking; toasted sesame oil is added at serving. The anticipated results below describe the kabocha-based preparation. Substitution quantities and comparative outcomes are not specified in the source recipe.
+\section*{Materials}
+\subsection*{Ingredients}
+\tablecaption{Table 1 | Ingredients for 2 generous bowls.}
+\begin{tabularx}{\linewidth}{@{}X l@{}}
+\toprule
+\sffamily\bfseries Ingredient & \sffamily\bfseries Quantity\\\midrule
+Cabbage & 200 g\\
+Onion & 1 medium\\
+Carrot & 1 large\\
+Kabocha squash, prepared & 250 g\\
+Water & 750 ml, plus extra as required\\
+Extra virgin olive oil & 1 tbsp\\
+Salt & $\frac{1}{4}$ tsp, plus more to taste\\
+Freshly ground black pepper & To taste\\\bottomrule
+\end{tabularx}
+
+\textbf{Optional ingredients.} 2 eggs or 150 g raw peeled prawns; a few drops of toasted sesame oil; a chopped tomato.
+\subsection*{Equipment}
+A 3-litre pot with a lid, a knife, a chopping board and a spoon. A fork is used to assess vegetable tenderness in step 3.
+\newpage
+\section*{Procedure}
+\begin{enumerate}[label=\textcolor{protocolblue}{\sffamily\bfseries\arabic*\,|},leftmargin=21pt,labelsep=7pt,itemsep=7pt,parsep=3pt,topsep=3pt]
+\item \textbf{Prepare the vegetables.} Wash the vegetables. Cut the cabbage into broad strips, slice the onion and cut the carrot into thin rounds. Peel and deseed the squash, then cut it into 2 cm cubes.
+\item \textbf{Assemble and heat.} Pour the water into the pot first. Add the olive oil, followed by the vegetables and salt. If using tomato, add it with the vegetables. Cover and bring to the boil over medium-high heat.
+\item \textbf{Simmer the vegetables.} Reduce the heat and leave the lid slightly ajar. Stir once the cabbage has wilted. Simmer gently for 15--20 min, until a fork slides easily into the carrot and squash.
+\critical{CRITICAL STEP}{Assess tenderness in both the carrot and squash before proceeding; elapsed time alone does not define the endpoint.}
+\item \textbf{Incorporate optional protein.}
+\par\textit{Egg option.} Beat the eggs. Pour them slowly into the simmering soup while stirring gently to form ribbons. Cook until fully set.
+\par\textit{Prawn option.} Add the prawns and simmer for approximately 3--4 min, until opaque and steaming hot throughout.
+\critical{CAUTION}{Complete the stated cooking endpoint for the selected addition before serving.}
+\item \textbf{Season and serve.} Remove the pot from the heat. Taste the broth, adjust the salt and add freshly ground black pepper. Divide between two bowls. If using toasted sesame oil, finish with a few drops.
+\end{enumerate}
+\section*{Timing}
+\tablecaption{Table 2 | Timing supplied in the source recipe.}
+\begin{tabularx}{\linewidth}{@{}X l@{}}
+\toprule
+\sffamily\bfseries Stage & \sffamily\bfseries Duration\\\midrule
+Preparation (step 1) & 10 min\\
+Cooking (steps 2--4) & 20--25 min\\
+Vegetable simmer (within step 3) & 15--20 min\\
+Optional prawn cooking (within step 4) & Approximately 3--4 min\\\bottomrule
+\end{tabularx}
+
+The simmering and prawn-cooking intervals are components of the cooking stage. No separate duration is specified for the egg option; cook until fully set.
+\section*{Troubleshooting}
+\tablecaption{Table 3 | Broth adjustments before serving (step 5).}
+\begin{tabularx}{\linewidth}{@{}p{31mm} X@{}}
+\toprule
+\sffamily\bfseries Problem & \sffamily\bfseries Adjustment\\\midrule
+Broth is too thin & Mash a few squash cubes against the side of the pot and stir them back into the broth.\\
+Broth is too thick & Add hot water in small increments, stir and reassess the seasoning.\\\bottomrule
+\end{tabularx}
+\section*{Anticipated results}
+The preparation should yield 2 generous bowls of soup with silky cabbage and tender carrot. The broth should be golden and lightly sweet, with body provided by partially dispersed squash. Some squash pieces should retain their shape. These are qualitative serving endpoints; the source recipe does not report quantitative sensory measurements.
 \end{document}
