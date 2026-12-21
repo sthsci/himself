@@ -15,6 +15,8 @@ lang: en
 
 [Watch my science animations](animations/index.html){.icon-button}
 
+[Check out my recipes](recipes/index.html){.icon-button}
+
 ## About me {#about}
 
 <table class="about-card">
